@@ -1,0 +1,42 @@
+# Ignore Python cache and compiled files
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Ignore virtual environments (common names)
+venv/
+.env/
+.env.bak/
+.venv/
+
+# Ignore system files
+.DS_Store
+Thumbs.db
+
+# Ignore logs and temporary files
+*.log
+*.tmp
+*.bak
+
+# Ignore editor/IDE settings
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Ignore build/dist folders (if any Python packaging happens)
+build/
+dist/
+*.egg-info/
+
+# Ignore environment/config files
+.env.local
+.env.production
+.env.development
+
+# Ignore Jupyter Notebook checkpoints (if any used)
+.ipynb_checkpoints/
+
+# Ignore OS files
+*.swp
