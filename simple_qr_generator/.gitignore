@@ -1,0 +1,5 @@
+*qrcode.png
+__pycache__/
+venv/
+.env/
+qr_images/

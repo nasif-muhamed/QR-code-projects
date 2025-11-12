@@ -6,11 +6,11 @@ Each project explores different ways to work with QR codes — from simple gener
 ---
 
 ## 📂 Current / In-Progress Projects
+- [ ] **Simple QR Code Generator (Python Script)**
 
 ---
 
 ## 🗓️ Future Projects / Ideas
-- [ ] **Simple QR Code Generator (Python Script)**
 - [ ] **Flask QR Code Generator App**
 - [ ] **QR Code Generator with Custom Colors and Logos**
 - [ ] **QR Code Reader (using OpenCV or pyzbar)**
